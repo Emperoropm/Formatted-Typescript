@@ -2,7 +2,7 @@ import { Pool } from "pg";
 import dotenv from "dotenv";
 
 dotenv.config();
-export const pool = new Pool({
+export const pool1 = new Pool({
     user: process.env.PGUSER,
     password: process.env.PGPASSWORD,
     host: process.env.PGHOST,
@@ -10,3 +10,14 @@ export const pool = new Pool({
     database: process.env.PGDATABASE
 
 });
+
+export const pool2 = new Pool({
+    user: process.env.PGUSER,
+    password: process.env.PGPASSWORD,
+    host: process.env.PGHOST,
+    port: process.env.PGPORT ? parseInt(process.env.PGPORT) : 5432,
+    database: process.env.usersPGDATABASE
+
+});
+
+

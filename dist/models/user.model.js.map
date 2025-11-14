@@ -1,0 +1,1 @@
+{"version":3,"file":"user.model.js","sourceRoot":"","sources":["../../src/models/user.model.ts"],"names":[],"mappings":";;;AACA,MAAa,IAAI;IACb,EAAE,CAAS;IACX,QAAQ,CAAU;IAClB,QAAQ,CAAU;IAClB,YAAY,EAAS,EAAC,QAAgB,EAAE,QAAgB;QACpD,IAAI,CAAC,EAAE,GAAC,EAAE,CAAC;QACX,IAAI,CAAC,QAAQ,GAAG,QAAQ,CAAC;QACzB,IAAI,CAAC,QAAQ,GAAG,QAAQ,CAAC;IAC7B,CAAC;CACJ;AATD,oBASC"}

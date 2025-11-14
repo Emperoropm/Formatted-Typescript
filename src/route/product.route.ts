@@ -27,6 +27,11 @@ productController.deleteProduct(request,response);
 });
 
 
+router.post("/",(request,response)=>{
+
+});
+
+
 
 export default router;
 

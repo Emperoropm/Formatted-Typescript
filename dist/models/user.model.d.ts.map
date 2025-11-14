@@ -1,0 +1,1 @@
+{"version":3,"file":"user.model.d.ts","sourceRoot":"","sources":["../../src/models/user.model.ts"],"names":[],"mappings":"AACA,qBAAa,IAAI;IACb,EAAE,CAAC,EAAC,MAAM,CAAC;IACX,QAAQ,CAAC,EAAE,MAAM,CAAC;IAClB,QAAQ,CAAC,EAAE,MAAM,CAAC;gBACN,EAAE,EAAC,MAAM,EAAC,QAAQ,EAAE,MAAM,EAAE,QAAQ,EAAE,MAAM;CAK3D"}

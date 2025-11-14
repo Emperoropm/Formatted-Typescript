@@ -5,3 +5,4 @@ export const ProductSql = {
     getById: "Select * from product where id=$1",
     delete: "Delete from product where id=$1"
 };
+

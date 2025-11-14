@@ -5,22 +5,22 @@ const database_1 = require("../config/database");
 const product_sql_1 = require("../sql/product.sql");
 class ProductService {
     async getAll() {
-        const result = await database_1.pool.query(product_sql_1.ProductSql.getAll);
+        const result = await database_1.pool1.query(product_sql_1.ProductSql.getAll);
         return result.rows;
     }
     async insertProduct(product) {
-        const result = await database_1.pool.query(product_sql_1.ProductSql.insert, [product.name, product.price, product.description, product.quantity]);
+        const result = await database_1.pool1.query(product_sql_1.ProductSql.insert, [product.name, product.price, product.description, product.quantity]);
         return result.rows[0];
     }
     async deleteProduct(id) {
-        const result = await database_1.pool.query(product_sql_1.ProductSql.delete, [id]);
+        const result = await database_1.pool1.query(product_sql_1.ProductSql.delete, [id]);
     }
     async updateProduct(product, id) {
-        const result = await database_1.pool.query(product_sql_1.ProductSql.update, [product.name, product.price, product.description, product.quantity, product.id]);
+        const result = await database_1.pool1.query(product_sql_1.ProductSql.update, [product.name, product.price, product.description, product.quantity, product.id]);
         return result.rows[0];
     }
     async getProductById(id) {
-        const result = await database_1.pool.query(product_sql_1.ProductSql.getById, [id]);
+        const result = await database_1.pool1.query(product_sql_1.ProductSql.getById, [id]);
         return result.rows[0];
     }
 }

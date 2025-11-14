@@ -19,5 +19,7 @@ router.patch("/", (request, response) => {
 router.delete("/:id", (request, response) => {
     productController.deleteProduct(request, response);
 });
+router.post("/", (request, response) => {
+});
 exports.default = router;
 //# sourceMappingURL=product.route.js.map
