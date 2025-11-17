@@ -1,1 +1,1 @@
-{"version":3,"file":"logbook.sql.js","sourceRoot":"","sources":["../../src/sql/logbook.sql.ts"],"names":[],"mappings":";;;AAAa,QAAA,UAAU,GAAC;IACpB,MAAM,EAAC,kJAAkJ;CAC5J,CAAC"}
+{"version":3,"file":"logbook.sql.js","sourceRoot":"","sources":["../../src/sql/logbook.sql.ts"],"names":[],"mappings":";;;AAAa,QAAA,UAAU,GAAC;IACpB,MAAM,EAAC,kJAAkJ;IACzJ,MAAM,EAAC,wCAAwC;IAC/C,MAAM,EAAC,wIAAwI;IAC/I,MAAM,EAAC,iCAAiC;CAC3C,CAAC"}
